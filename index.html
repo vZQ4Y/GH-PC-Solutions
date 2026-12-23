@@ -4,19 +4,21 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="PC-Service, Reparatur und Support in der Region Regensburg.">
+    <meta name="description" content="PC-Service, Reparatur und Support in der Region Regensburg – jetzt mit 20 % Weihnachtsrabatt auf alles.">
+    <meta name="theme-color" content="#070b13">
     <title>GH-PC Solutions | Reparatur & Support</title>
     <link rel="stylesheet" href="style.css">
+    <script src="xmas.js" defer></script>
 </head>
 
 <body>
             <!-- Navigation -->
 <header class="nav">
 
-    <a class="brand" href="/"
+    <a class="brand" href="index.html"
        aria-label="GH-PC Solutions – Startseite">
 
-        <img src="./images/logo_small_transparent.png"
+        <img src="images/logo_small_transparent.png"
              alt="logo">
 
         <span class="brand-text">
@@ -27,21 +29,86 @@
 
     <nav>
         <a href="#leistungen">Leistungen</a>
-        <a href="/preise/">Preise</a>
+        <a href="./preise/index.html">Preise</a>
         <a href="#ablauf">Ablauf</a>
         <a href="#ueber-mich">Über mich</a>
         <a href="#kontakt">Kontakt</a>
     </nav>
 
-    <a class="nav-cta" href="/formular/">
+    <a class="nav-cta" href="./formular/index.html">
         Jetzt anfragen →
     </a>
 
 </header>
 
+    <!-- Weihnachtsaktion: großer 20%-Rabatt-Banner -->
+    <section class="xmas-banner" id="xmas-deal" aria-labelledby="xmas-deal-title">
+        <div class="xmas-banner-inner">
+            <div class="xmas-banner-copy">
+                <div class="xmas-banner-kicker">
+                    <span aria-hidden="true">🎄</span> Weihnachtsaktion
+                </div>
+
+                <p class="xmas-banner-title" id="xmas-deal-title">
+                    <span class="xmas-banner-percent">20&nbsp;%</span>
+                    <span class="xmas-banner-words">Rabatt<br><em>auf alles!</em></span>
+                </p>
+
+                <p class="xmas-banner-text">
+                    Schnee fällt, der PC streikt? Sichere dir jetzt <strong>20&nbsp;% Rabatt auf alle Leistungen</strong>
+                    – von der Fehlerdiagnose über die Reinigung bis zum PC-Zusammenbau.
+                </p>
+
+                <div class="xmas-banner-actions">
+                    <a class="button primary xmas-banner-btn" href="#kontakt">
+                        Jetzt Rabatt sichern →
+                    </a>
+
+                    <a class="xmas-banner-link" href="./formular/index.html">
+                        Oder direkt zum Online-Formular →
+                    </a>
+                </div>
+            </div>
+
+            <div class="xmas-seal" aria-hidden="true">
+                <svg class="xmas-seal-ring" viewBox="0 0 200 200" focusable="false">
+                    <defs>
+                        <path id="xmas-seal-path" d="M 100,100 m -77,0 a 77,77 0 1,1 154,0 a 77,77 0 1,1 -154,0" />
+                    </defs>
+                    <text textLength="442" lengthAdjust="spacing">
+                        <textPath href="#xmas-seal-path" startOffset="0">WEIHNACHTSAKTION ✦ 20 % RABATT ✦ XMAS DEAL ✦</textPath>
+                    </text>
+                </svg>
+
+                <div class="xmas-seal-core">
+                    <svg viewBox="0 0 64 64" focusable="false">
+                        <defs>
+                            <linearGradient id="xmas-gift-box" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0" stop-color="#ff6268" />
+                                <stop offset="1" stop-color="#c4212f" />
+                            </linearGradient>
+                            <linearGradient id="xmas-gift-gold" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stop-color="#fff0c0" />
+                                <stop offset="1" stop-color="#f0b243" />
+                            </linearGradient>
+                        </defs>
+                        <rect x="10" y="28" width="44" height="27" rx="4" fill="url(#xmas-gift-box)" />
+                        <rect x="6" y="20" width="52" height="12" rx="4" fill="#e0333f" />
+                        <rect x="6" y="20" width="52" height="4" rx="2" fill="#ff8a8e" opacity=".55" />
+                        <rect x="28.5" y="20" width="7" height="35" fill="url(#xmas-gift-gold)" />
+                        <rect x="10" y="34" width="44" height="6" rx="1" fill="url(#xmas-gift-gold)" opacity=".95" />
+                        <path d="M32 20C24 19 12.5 16 12.8 9.8 13 5 19.6 4.2 23.4 8.6 26.4 12 29.8 16.6 32 20Z" fill="url(#xmas-gift-gold)" />
+                        <path d="M32 20C40 19 51.5 16 51.2 9.8 51 5 44.4 4.2 40.6 8.6 37.6 12 34.2 16.6 32 20Z" fill="url(#xmas-gift-gold)" />
+                        <circle cx="32" cy="19.5" r="4.2" fill="#ffe9a8" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
 	<section id="home" class="solutions">
         <div class="solutions-content">
-            <div class="eyebrow">PC-Service & Reparatur · Region Regensburg</div>
+            <div class="eyebrow">Xmas Edition · PC-Service & Reparatur · Region Regensburg</div>
 
             <h1>
                 Dein PC.<br>
@@ -58,7 +125,7 @@
                     E-Mail schreiben →
                 </a>
 
-                <a class="button ghost" href="/formular/">
+                <a class="button ghost" href="./formular/index.html">
                     Zum Online Formular →
                 </a>
             </div>
@@ -426,10 +493,9 @@
                     Meinen ersten eigenen PC habe ich mir im September 2022 zusammengebaut. Es war etwas herausfordernd, aber es 
                     hat mir sehr viel Freude bereitet. Für die Familie habe ich gerne den Job als "IT-ler" übernommen und bei 
                     Problemen, die Ursache herausgefunden und behoben. Sei es Speicherplatzmangel, ein sich aufhängender PC, 
-                    und mehr. Zudem verfolge ich seit mehreren Jahren aktuelle Markttrends und Neuigkeiten aus der IT-Branche,
-					insbesondere im Bereich PC-Hardware, Software und künstliche Intelligenz.
-					Wenn es meine Zeit erlaubt, beschäftige ich mich außerdem mit dem Erlernen gängiger Programmiersprachen. 
-					<br><br>
+                    und mehr. Zudem sehe ich mir bereits seit vielen Jahren sehr gerne PC-Reparatur Videos und Marktübersichten, 
+                    sowie Neuigkeiten in der IT-Welt an und manchmal, wenn ich die Zeit und Motivation dazu finde, lerne ich die 
+                    gängigen Programmiersprachen. <br><br>
 	                Mein Anspruch: Probleme sauber analysieren, Lösungen verständlich erklären und nur das machen, was tatsächlich sinnvoll ist. 
                     Ich kann auch gerne bei Fragen zum Zusammenbau eines PCs unterstützen. Schreib mir dazu gerne eine E-Mail und 
                     ich melde mich sobald ich kann.
@@ -451,11 +517,15 @@
             </div>
 
             <div class="contact-actions">
+                <p class="xmas-contact-promo">
+                    🎁 <strong>Weihnachtsaktion:</strong> 20&nbsp;% Rabatt auf alles – jetzt unverbindlich anfragen!
+                </p>
+
                 <a class="button primary" href="mailto:kontakt@gh-pc-solutions.de?subject=PC-Service%20Anfrage">
                     E-Mail schreiben →
                 </a>
 
-                <a class="button ghost" href="/formular/">
+                <a class="button ghost" href="./formular/index.html">
                     Zum Online Formular →
                 </a>
 
@@ -513,8 +583,8 @@
         </div>
 
         <div class="footer-links">
-            <a href="/impressum/">Impressum</a>
-            <a href="/datenschutz/">Datenschutz</a>
+            <a href="./impressum/index.html">Impressum</a>
+            <a href="./datenschutz/index.html">Datenschutz</a>
         </div>
 
         <div>
