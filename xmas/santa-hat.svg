@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="hat" x1="14" y1="40" x2="48" y2="12" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d92633"/>
+      <stop offset=".55" stop-color="#f0434f"/>
+      <stop offset="1" stop-color="#ff6b72"/>
+    </linearGradient>
+    <linearGradient id="brim" x1="6" y1="40" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe8f7"/>
+    </linearGradient>
+    <radialGradient id="pom" cx=".35" cy=".3" r=".8">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#cfe2f5"/>
+    </radialGradient>
+  </defs>
+  <path d="M12.5 42.5C14 28.5 26.5 13 49.5 9.5c-5 7.5-7.4 19-4.6 35.5L12.5 42.5Z" fill="url(#hat)"/>
+  <path d="M18.5 39c2.6-9.5 9.8-18.2 21-23.2" stroke="#ff9da2" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>
+  <path d="M37 38.8c-.6-5.3-.2-10.2 1.9-15.2" stroke="#a91524" stroke-width="2.4" stroke-linecap="round" opacity=".38"/>
+  <rect x="5.5" y="39.5" width="46" height="11.5" rx="5.75" fill="url(#brim)" transform="rotate(-4.5 28.5 45.2)"/>
+  <circle cx="51.6" cy="10.2" r="7.2" fill="url(#pom)"/>
+</svg>
